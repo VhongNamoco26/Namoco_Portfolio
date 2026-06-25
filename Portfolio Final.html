@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f7f7fb;
+      color: #1f1f1f;
+    }
+
+    header {
+      background: #ffffff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-box {
+      width: 35px;
+      height: 35px;
+      border-radius: 12px;
+      background-image: url("https://raw.githubusercontent.com/VhongNamoco26/Namoco_Part_I/refs/heads/main/Vhong_Formal_Attire-removebg-preview.png");
+      background-size: cover;
+      background-position: center;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      font-weight: 600;
+      font-size: 14px;
+      color: #555;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #555;
+    }
+
+    nav a:hover {
+      color: #7b61ff;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+
+    .menu-toggle span {
+      width: 25px;
+      height: 3px;
+      background: #333;
+      border-radius: 5px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #666;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .section h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #7b61ff;
+	  text-decoration: none;
+    }
+	.card h3 a {
+      margin-bottom: 15px;
+      color: #7b61ff;
+	  text-decoration: none;
+    }
+
+    .card p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .skill {
+      background: #7b61ff;
+      color: white;
+      padding: 8px 18px;
+      border-radius: 25px;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 13px;
+      color: #777;
+    }
+
+    @media (max-width: 975px) {
+      nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-box"></div>
+    <div>
+      <div style="font-weight:700;">Portfolio</div>
+      <div style="font-size:12px;color:#777;">Everything about me</div>
+    </div>
+  </div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="navMenu">
+    <a href="Homepage.html">Home</a>
+    <a href="About Me.html">About Me</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Portfolio.html">Portfolio</a>
+    <a href="#">Tools & Platforms</a>
+    <a href="Contacts.html">Contacts</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>My Portfolio</h1>
+  <p>A collection of my email templates, projects, and technical skills.</p>
+</section>
+
+<!-- Email Templates -->
+<section class="section">
+  <h2>Email Strategy</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Campaign Building & Scheduling</h3>
+      <p>Creating, configuring, and scheduling email campaigns to align with marketing goals and customer engagement strategies.</p>
+    </div>
+
+    <div class="card">
+      <h3>Audience targeting and segmentation</h3>
+      <p>Dividing audiences into targeted segments based on demographics, behavior, purchase history, and engagement data to improve campaign performance.</p>
+    </div>
+    
+    <div class="card">
+      <h3>Personalization techniques</h3>
+      <p>Using customer data, dynamic content, and behavioral insights to deliver relevant and personalized email experiences.</p>
+    </div>
+    
+    <div class="card">
+      <h3>A/B Splitting techniques</h3>
+      <p>Conducting split tests on subject lines, content, design, send times, and CTAs to optimize engagement and conversion rates.</p>
+    </div>
+    
+  </div>
+</section>
+
+<!-- Email Templates -->
+<section class="section">
+  <h2>Email Design</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>HTML/CSS knowledge</h3>
+      <p>Fully responsive promotional template designed for mobile-first users. Optimized layout, CTA placement, and clean HTML structure.</p>
+    </div>
+
+    <div class="card">
+      <h3>Mobile-responsive email design</h3>
+      <p>Designing emails that display correctly and provide an optimal user experience across mobile, tablet, and desktop devices.</p>
+    </div>
+    
+    <div class="card">
+      <h3>Using email builders ESP (Klaviyo, Listrak, etc.)</h3>
+      <p>Creating and managing email campaigns using drag-and-drop email builders in marketing automation platforms.</p>
+    </div>
+    
+  </div>
+</section>
+
+<!-- Email Templates -->
+<section class="section">
+  <h2>Automation & Flows</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Welcome Email Flow</h3>
+      <p>New subscriber joins your email list.</p>
+    </div>
+    
+    <div class="card">
+      <h3>Abandoned Cart Flow</h3>
+      <p>Customer adds items to cart but doesn't purchase.</p>
+    </div>
+    
+    <div class="card">
+      <h3>Browse Abandonment Flow</h3>
+      <p>Visitor views products but doesn't add to cart.</p>
+    </div>
+    
+     <div class="card">
+      <h3>Post-Purchase Flow</h3>
+      <p>Customer places an order.</p>
+    </div>
+    
+    <div class="card">
+      <h3>Customer Win-Back Flow</h3>
+      <p>Customer hasn't purchased for a certain period (e.g., 60–180 days).</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Email Templates -->
+<section class="section">
+  <h2>Email Platforms</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>Klaviyo</h3>
+    </div>
+    
+    <div class="card">
+      <h3>Listrak</h3>
+    </div>
+    
+    <div class="card">
+      <h3>Constant Contacts</h3>
+    </div>
+    
+     <div class="card">
+      <h3>Cordial</h3>
+    </div>
+    
+    <div class="card">
+      <h3>Omnisend</h3>
+    </div>
+    
+    <div class="card">
+      <h3>Iterable</h3>
+    </div>
+    
+    <div class="card">
+      <h3>Customer.io</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- Dreamweaver Project -->
+<section class="section">
+  <h2>Mini Dreamweaver Project</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3>
+      <a href="MailWeaverJBN Studio II.html" target="_blank">Website Layout Project</a>
+      </h3>
+      <p>A mini website built using HTML & CSS in Dreamweaver. Demonstrates responsive layout structure, navigation design, and styling fundamentals.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section">
+  <h2>Skills I’ve Learned</h2>
+  <div class="skills-list">
+    <div class="skill">Email Campaign Management</div>
+    <div class="skill">Customer Segmentation</div>
+    <div class="skill">Marketing Automation</div>
+    <div class="skill">A/B Testing</div>
+    <div class="skill">Email Analytics & Reporting</div>
+    <div class="skill">Liquid Templating</div>
+    <div class="skill">HTML/CSS</div>
+    <div class="skill">Deliverability Best Practic</div>
+    <div class="skill">Excel & Google Sheets</div>
+    <div class="skill">QA Testing</div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Portfolio Joselito Namoco
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
